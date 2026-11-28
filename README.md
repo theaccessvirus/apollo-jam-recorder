@@ -8,4 +8,4 @@ A simple macOS recorder for jamming along with a backing track. It records the s
 
 **Save Folder** sets the parent for timestamped takes. Both WAVs follow the interface sample rate. Choose hardware bit depth or 32-bit float. Input monitoring starts muted, and the app remembers your settings.
 
-To build from source on a Mac with Xcode installed, run `./build.command`. The app is written to `Distribution/`.
+To build from source on a Mac with Xcode installed, run `./build.command`. The app is written to `Distribution/`. For a notarized distribution build, set `JAM_SIGN_IDENTITY` and `JAM_NOTARY_PROFILE` before running the same command.
