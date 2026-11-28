@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key>
+	<string>JamRecorder</string>
+	<key>CFBundleIdentifier</key>
+	<string>audio.tonedepth.JamRecorder</string>
+	<key>CFBundleName</key>
+	<string>Jam Recorder</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.2</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>Open Jam Recorder</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>tonedepth-jam</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>3</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.2</string>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>Record a stereo guide from playing Mac apps alongside the synth.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Record your synth from Apollo LINE 7 and LINE 8.</string>
+</dict>
+</plist>

@@ -1,0 +1,7 @@
+.DS_Store
+.build/
+.swiftpm/
+*.zip
+*.wav
+Distribution/*.app/
+Distribution/Read Me.txt
